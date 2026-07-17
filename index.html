@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinos de Sonho - Guia Roma</title>
+    <style>
+        /* Estilos Globais Modernos */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            padding-bottom: 30px;
+        }
+
+        /* Topo do App */
+        .header {
+            background: linear-gradient(135deg, #1d3557, #457b9d);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom-left-radius: 25px;
+            border-bottom-right-radius: 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            font-size: 1.6rem;
+            margin-bottom: 5px;
+            letter-spacing: 0.5px;
+        }
+
+        .header p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* Container Principal */
+        .container {
+            width: 92%;
+            max-width: 500px;
+            margin: 20px auto 0 auto;
+        }
+
+        /* Títulos de Secções */
+        .section-title {
+            font-size: 1.1rem;
+            color: #1d3557;
+            margin: 25px 0 10px 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Cartões de Conteúdo */
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            border: 1px solid rgba(0,0,0,0.03);
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .card h3 {
+            font-size: 1.1rem;
+            color: #2b2d42;
+        }
+
+        .card p {
+            font-size: 0.88rem;
+            color: #6c757d;
+            line-height: 1.4;
+        }
+
+        /* Botões */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-top: 6px;
+            transition: background 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-maps {
+            background-color: #eef1f6;
+            color: #457b9d;
+        }
+
+        .btn-maps:active {
+            background-color: #dbe3f0;
+        }
+
+        .btn-call {
+            background-color: #e63946;
+            color: white;
+        }
+
+        .btn-call:active {
+            background-color: #cb2d3a;
+        }
+
+        .btn-agency {
+            background-color: #457b9d;
+            color: white;
+        }
+
+        .btn-agency:active {
+            background-color: #386785;
+        }
+
+        /* Badges de Destaque */
+        .badge {
+            align-self: flex-start;
+            font-size: 0.75rem;
+            padding: 3px 8px;
+            border-radius: 20px;
+            font-weight: bold;
+            background-color: #e2eafc;
+            color: #3b5998;
+        }
+
+        .badge-dinner {
+            background-color: #faedcd;
+            color: #d4a373;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho Principal -->
+    <div class="header">
+        <h1>DESTINOS DE SONHO</h1>
+        <p>A Cidade Eterna espera por si • 09 a 15 Setembro 2026</p>
+    </div>
+
+    <div class="container">
+
+        <!-- CONTACTOS DE EMERGÊNCIA -->
+        <div class="section-title">🚨 Emergências e Apoio</div>
+        
+        <div class="card" style="border-left: 5px solid #e63946;">
+            <h3>Suporte Destinos de Sonho</h3>
+            <p>Precisa de ajuda com o voo, transfer ou hotel? Ligue-nos a qualquer hora.</p>
+            <a href="tel:+351912345679" class="btn btn-agency">📞 Ligar para a Agência (912 345 679)</a>
+        </div>
+
+        <div class="card">
+            <h3>Emergência Geral (Itália)</h3>
+            <p>Número europeu de socorro para bombeiros, ambulância ou polícia.</p>
+            <a href="tel:112" class="btn btn-call">🚑 Ligar 112</a>
+        </div>
+
+        <div class="card">
+            <h3>Polícia de Roma (Polizia di Stato)</h3>
+            <p>Para reportar perdas de documentos ou problemas de segurança local.</p>
+            <a href="tel:113" class="btn btn-call">👮 Ligar 113</a>
+        </div>
+
+
+        <!-- OS HOTÉIS DA APRESENTAÇÃO -->
+        <div class="section-title">🏨 Hotéis Selecionados</div>
+
+        <div class="card">
+            <span class="badge">Opção A • Bairro Prati</span>
+            <h3>Twentyone Hotel 4*</h3>
+            <p>Via Cola di Rienzo. Localizado no bairro elegante de Prati, ótimo para compras e a 10 min a pé do Castel Sant'Angelo.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Twentyone+Hotel+Rome" target="_blank" class="btn btn-maps">📍 Ver no Google Maps</a>
+        </div>
+
+        <div class="card">
+            <span class="badge">Opção B • Via Veneto</span>
+            <h3>Roma Boutique Hotel 4*</h3>
+            <p>Situado num edifício histórico atrás da famosa Via Veneto, a escassos minutos a pé da Fontana di Trevi.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Roma+Boutique+Hotel+Rome" target="_blank" class="btn btn-maps">📍 Ver no Google Maps</a>
+        </div>
+
+        <div class="card">
+            <span class="badge badge-dinner">Opção C • Meia Pensão</span>
+            <h3>Eurostars Roma Aeterna 4*</h3>
+            <p>Instalado numa antiga fábrica farmacêutica na zona pedonal do Pigneto. Inclui Pequeno-Almoço e Jantar.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Eurostars+Roma+Aeterna+Rome" target="_blank" class="btn btn-maps">📍 Ver no Google Maps</a>
+        </div>
+
+
+        <!-- MONUMENTOS IMPORTANTES -->
+        <div class="section-title">🏛️ Monumentos Obrigatórios</div>
+
+        <div class="card">
+            <h3>Coliseu de Roma (Anfiteatro Flávio)</h3>
+            <p>O maior anfiteatro do mundo antigo e o grande símbolo da Roma Antiga.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Colosseum+Rome" target="_blank" class="btn btn-maps">🗺️ Como Chegar</a>
+        </div>
+
+        <div class="card">
+            <h3>Fontana di Trevi</h3>
+            <p>A fonte barroca mais famosa do mundo. Lembre-se de atirar uma moeda para garantir o seu regresso!</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Trevi+噴水+Rome" target="_blank" class="btn btn-maps">🗺️ Como Chegar</a>
+        </div>
+
+        <div class="card">
+            <h3>O Panteão (Pantheon)</h3>
+            <p>O templo de todos os deuses, famoso pela sua gigantesca cúpula aberta no topo.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Pantheon+Rome" target="_blank" class="btn btn-maps">🗺️ Como Chegar</a>
+        </div>
+
+        <div class="card">
+            <h3>Praça e Basílica de São Pedro (Vaticano)</h3>
+            <p>O centro do Vaticano. Explore a praça monumental, os museus e suba à magnífica Cúpula.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=St.+Peter's+Basilica" target="_blank" class="btn btn-maps">🗺️ Como Chegar</a>
+        </div>
+
+        <div class="card">
+            <h3>Castel Sant'Angelo</h3>
+            <p>O imponente castelo nas margens do Rio Tibre, muito próximo do Vaticano e de Prati.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Castel+Sant'Angelo" target="_blank" class="btn btn-maps">🗺️ Como Chegar</a>
+        </div>
+
+        <div class="card">
+            <h3>Bairro de Trastevere</h3>
+            <p>O local perfeito para a sua "Rota Boémia". Cheio de ruelas charmosas e os melhores restaurantes de massa típica.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Trastevere+Rome" target="_blank" class="btn btn-maps">🗺️ Como Chegar</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
